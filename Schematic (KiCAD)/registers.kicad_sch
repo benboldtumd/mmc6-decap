@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "8ccd41d0-ae26-4f73-81d0-d84f827fdab6")
+	(uuid "6431a59c-4c3a-41ec-a12a-aab9eba5dc31")
 	(paper "USLedger")
 	(lib_symbols
 		(symbol "D-FF_No_Reset_1"
@@ -1431,7 +1431,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "D-FF_Reset_3"
+		(symbol "D-FF_Set_1"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1452,7 +1452,7 @@
 					(justify top)
 				)
 			)
-			(property "Value" "D-FF Reset"
+			(property "Value" "D-FF Set"
 				(at 0 -5.842 0)
 				(do_not_autoplace)
 				(effects
@@ -1488,7 +1488,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "D-FF_Reset_3_0_1"
+			(symbol "D-FF_Set_1_0_1"
 				(rectangle
 					(start -2.54 2.54)
 					(end 3.81 -5.08)
@@ -1513,7 +1513,7 @@
 					)
 				)
 			)
-			(symbol "D-FF_Reset_3_1_1"
+			(symbol "D-FF_Set_1_1_1"
 				(circle
 					(center 4.1275 -1.27)
 					(radius 0.3175)
@@ -1534,7 +1534,7 @@
 						(justify left)
 					)
 				)
-				(text "/Reset"
+				(text "/Set"
 					(at -2.286 -1.27 0)
 					(effects
 						(font
@@ -1582,230 +1582,7 @@
 				(pin input line
 					(at -5.08 -1.27 0)
 					(length 2.54)
-					(name "/Reset"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "Clock"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "Q"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 -1.27 180)
-					(length 1.905)
-					(name "/Q"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "D-FF_Reset_4"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.318 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "D-FF Reset"
-				(at 0 -5.842 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "D-FF_Reset_4_0_1"
-				(rectangle
-					(start -2.54 2.54)
-					(end 3.81 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -3.175) (xy -1.905 -3.81) (xy -2.54 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D-FF_Reset_4_1_1"
-				(circle
-					(center 4.1275 -1.27)
-					(radius 0.3175)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "D"
-					(at -2.286 1.27 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify left)
-					)
-				)
-				(text "/Reset"
-					(at -2.286 -1.27 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify left)
-					)
-				)
-				(text "Q"
-					(at 3.556 1.27 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify right)
-					)
-				)
-				(text "/Q"
-					(at 3.556 -1.27 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify right)
-					)
-				)
-				(pin input line
-					(at -5.08 1.27 0)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -1.27 0)
-					(length 2.54)
-					(name "/Reset"
+					(name "/Set"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3723,6 +3500,229 @@
 					(at -5.08 -1.27 0)
 					(length 2.54)
 					(name "/Reset"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -3.81 0)
+					(length 2.54)
+					(name "Clock"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 1.27 180)
+					(length 2.54)
+					(name "Q"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 -1.27 180)
+					(length 1.905)
+					(name "/Q"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MMC6:D-FF_Set"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.318 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "D-FF Set"
+				(at 0 -5.842 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D-FF_Set_0_1"
+				(rectangle
+					(start -2.54 2.54)
+					(end 3.81 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.175) (xy -1.905 -3.81) (xy -2.54 -4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D-FF_Set_1_1"
+				(circle
+					(center 4.1275 -1.27)
+					(radius 0.3175)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "D"
+					(at -2.286 1.27 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify left)
+					)
+				)
+				(text "/Set"
+					(at -2.286 -1.27 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify left)
+					)
+				)
+				(text "Q"
+					(at 3.556 1.27 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify right)
+					)
+				)
+				(text "/Q"
+					(at 3.556 -1.27 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify right)
+					)
+				)
+				(pin input line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "/Set"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10782,17 +10782,6 @@
 		)
 		(uuid "8114bef3-f3da-48e3-8f6b-531a42e34d51")
 	)
-	(text "Note: A001.4 & .6 appear\nto be inverted vs .5 & .7\nwhen looking physically\nwhere their outputs are tapped.\n\nHowever, downstream logic\nseems to want all of them +.\n\nThis leaves the possibility of\ninverted inputs on the gates\nwhere they are received."
-		(exclude_from_sim no)
-		(at 298.196 73.914 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9163c9db-2cea-43ae-9290-64f9b88da8bb")
-	)
 	(text "R6 Register"
 		(exclude_from_sim no)
 		(at 180.086 112.014 0)
@@ -14127,9 +14116,9 @@
 			)
 		)
 	)
-	(global_label "+$A001.5{H16}"
+	(global_label "{slash}$A001.5{H16}"
 		(shape output)
-		(at 278.13 67.31 0)
+		(at 278.13 69.85 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14139,7 +14128,7 @@
 		)
 		(uuid "8caa1327-3e3b-4948-8605-f28682d5accb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 295.8714 67.31 0)
+			(at 295.6295 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14545,9 +14534,9 @@
 			)
 		)
 	)
-	(global_label "+$A001.7{H15}"
+	(global_label "{slash}$A001.7{H15}"
 		(shape output)
-		(at 278.13 92.71 0)
+		(at 278.13 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14557,7 +14546,7 @@
 		)
 		(uuid "9c0a3941-3c43-494e-a37f-2271b0e11575")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 295.8714 92.71 0)
+			(at 295.6295 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16530,87 +16519,6 @@
 		)
 	)
 	(symbol
-		(lib_name "D-FF_Reset_4")
-		(lib_id "MMC6:D-FF_Reset")
-		(at 271.78 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "063ba9f3-b18b-4768-ad5c-1af395259137")
-		(property "Reference" "H26"
-			(at 271.78 76.962 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "D-FF Reset"
-			(at 271.78 87.122 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 271.78 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "f8eb99c9-4cb8-4720-ad9d-2689e7b43227")
-		)
-		(pin ""
-			(uuid "309f9d8b-be2e-485b-81db-7a1f7edda23e")
-		)
-		(pin ""
-			(uuid "c4699a0a-1d65-4c4a-b2f8-0a39b201f7ad")
-		)
-		(pin ""
-			(uuid "becd1b78-c053-4127-998b-b18da50cd7c1")
-		)
-		(pin ""
-			(uuid "c3118b02-70a2-4ed0-9eac-85be862724a3")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/94adb8e2-16e5-41dc-a830-f4356086d51b"
-					(reference "H26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_4_2")
 		(lib_id "MMC6:NAND_4")
 		(at 64.77 128.27 0)
@@ -17739,8 +17647,7 @@
 		)
 	)
 	(symbol
-		(lib_name "D-FF_Reset_3")
-		(lib_id "MMC6:D-FF_Reset")
+		(lib_id "MMC6:D-FF_Set")
 		(at 271.78 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17748,7 +17655,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "497670e0-4e5a-4099-96f4-55e582a5a40c")
+		(uuid "49df7a4e-1383-4a07-89d0-1f9014659554")
 		(property "Reference" "H25"
 			(at 271.78 51.562 0)
 			(do_not_autoplace yes)
@@ -17759,7 +17666,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "D-FF Reset"
+		(property "Value" "D-FF Set"
 			(at 271.78 61.722 0)
 			(do_not_autoplace yes)
 			(effects
@@ -17796,22 +17703,22 @@
 			)
 		)
 		(pin ""
-			(uuid "06c0c593-8d96-4cea-b52e-fc83857bfac8")
+			(uuid "ac3e27ac-1bff-4ce9-a203-4e7077a0650f")
 		)
 		(pin ""
-			(uuid "b38f9e7d-0e0b-4356-a3e5-40e73c35fe50")
+			(uuid "04e5dd44-71fe-44fc-a98c-903a43a80101")
 		)
 		(pin ""
-			(uuid "4a7bea8e-1641-43c2-86b3-948358aa25b1")
+			(uuid "54a5575d-4b2b-4448-99ae-027e2ba18e27")
 		)
 		(pin ""
-			(uuid "2ab88a06-bae1-4abb-917a-886fefde825a")
+			(uuid "6968146c-709f-407a-b8a6-1147d534d275")
 		)
 		(pin ""
-			(uuid "d579f60b-d786-41cd-aa08-50778d88c66f")
+			(uuid "d8b28bad-df6d-48c8-aa8e-05b3acabba51")
 		)
 		(instances
-			(project "MMC6"
+			(project ""
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/94adb8e2-16e5-41dc-a830-f4356086d51b"
 					(reference "H25")
 					(unit 1)
@@ -19891,6 +19798,87 @@
 			(project ""
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/94adb8e2-16e5-41dc-a830-f4356086d51b"
 					(reference "A2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "D-FF_Set_1")
+		(lib_id "MMC6:D-FF_Set")
+		(at 271.78 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfe2e02f-2c97-431e-af01-8d52010715fb")
+		(property "Reference" "H26"
+			(at 271.78 76.962 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "D-FF Set"
+			(at 271.78 87.122 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin ""
+			(uuid "e3f1110f-e562-4aba-a92e-7349d10a14d5")
+		)
+		(pin ""
+			(uuid "fa85229f-0165-4f7a-bcab-68408aafb8fc")
+		)
+		(pin ""
+			(uuid "4c9e4847-d003-4201-ae97-a93b58160a97")
+		)
+		(pin ""
+			(uuid "90283aea-75e4-4db0-ad05-72ca23198561")
+		)
+		(pin ""
+			(uuid "34213c61-1871-46cd-b723-93c8a94ea05f")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/94adb8e2-16e5-41dc-a830-f4356086d51b"
+					(reference "H26")
 					(unit 1)
 				)
 			)

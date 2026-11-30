@@ -5,7 +5,7 @@
 	(uuid "6293204b-d6fc-4c85-a48b-13182b7c2038")
 	(paper "USLedger")
 	(lib_symbols
-		(symbol "BUFFER_1"
+		(symbol "MMC6:BUFFER"
 			(pin_numbers
 				(hide yes)
 			)
@@ -62,7 +62,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "BUFFER_1_0_1"
+			(symbol "BUFFER_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.905) (xy -1.27 -1.905) (xy 1.905 0) (xy -1.27 1.905)
@@ -88,7 +88,7 @@
 					)
 				)
 			)
-			(symbol "BUFFER_1_1_1"
+			(symbol "BUFFER_1_1"
 				(pin input line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -128,7 +128,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "INVERT_12"
+		(symbol "MMC6:INVERT"
 			(pin_numbers
 				(hide yes)
 			)
@@ -185,7 +185,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "INVERT_12_0_1"
+			(symbol "INVERT_0_1"
 				(polyline
 					(pts
 						(xy -2.54 1.905) (xy -2.54 -1.905) (xy 0.635 0) (xy -2.54 1.905)
@@ -199,7 +199,7 @@
 					)
 				)
 			)
-			(symbol "INVERT_12_1_1"
+			(symbol "INVERT_1_1"
 				(circle
 					(center 1.27 0)
 					(radius 0.635)
@@ -233,6 +233,198 @@
 					(at 3.81 0 180)
 					(length 1.905)
 					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MMC6:Multiplexer_2to1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2to1 Multiplexer"
+				(at 0 -9.398 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Multiplexer_2to1_0_1"
+				(rectangle
+					(start -2.54 -1.905)
+					(end 2.54 -8.382)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.842) (xy 2.54 -5.842)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Multiplexer_2to1_1_1"
+				(text "A"
+					(at -2.286 -2.54 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify left)
+					)
+				)
+				(text "B"
+					(at -2.286 -5.08 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify left)
+					)
+				)
+				(text "B/A"
+					(at -2.286 -7.62 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify left)
+					)
+				)
+				(text "Y"
+					(at 2.286 -3.81 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+						(justify right)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -7.62 0)
+					(length 2.54)
+					(name "B/A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 5.08 -3.81 180)
+					(length 2.54)
+					(name "Y"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -710,7 +902,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMC6:XOR_2"
+		(symbol "MMC6:XNOR_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -731,7 +923,7 @@
 					(justify top)
 				)
 			)
-			(property "Value" "XOR_2"
+			(property "Value" "XNOR_2"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -767,7 +959,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "XOR_2_0_1"
+			(symbol "XNOR_2_0_1"
 				(bezier
 					(pts
 						(xy -3.81 2.54) (xy -2.54 1.27) (xy -2.54 -1.27) (xy -3.81 -2.54)
@@ -793,11 +985,22 @@
 					)
 				)
 			)
-			(symbol "XOR_2_1_1"
+			(symbol "XNOR_2_1_1"
 				(bezier
 					(pts
 						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
 					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
 					(stroke
 						(width 0)
 						(type solid)
@@ -844,7 +1047,7 @@
 				)
 				(pin output line
 					(at 6.35 0 180)
-					(length 3.81)
+					(length 2.54)
 					(name "X"
 						(effects
 							(font
@@ -962,7 +1165,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1019,7 +1222,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1154,7 +1357,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1211,7 +1414,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1346,7 +1549,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1403,7 +1606,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1538,7 +1741,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1595,7 +1798,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1730,7 +1933,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1787,7 +1990,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1922,7 +2125,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -1979,7 +2182,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2114,7 +2317,7 @@
 						(justify left)
 					)
 				)
-				(text "A/B"
+				(text "B/A"
 					(at -2.286 -7.62 0)
 					(effects
 						(font
@@ -2171,199 +2374,7 @@
 				(pin input line
 					(at -5.08 -7.62 0)
 					(length 2.54)
-					(name "A/B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 5.08 -3.81 180)
-					(length 2.54)
-					(name "Y"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Multiplexer_2to1_8"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "2to1 Multiplexer"
-				(at 0 -9.398 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Multiplexer_2to1_8_0_1"
-				(rectangle
-					(start -2.54 -1.905)
-					(end 2.54 -8.382)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -5.842) (xy 2.54 -5.842)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Multiplexer_2to1_8_1_1"
-				(text "A"
-					(at -2.286 -2.54 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify left)
-					)
-				)
-				(text "B"
-					(at -2.286 -5.08 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify left)
-					)
-				)
-				(text "A/B"
-					(at -2.286 -7.62 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify left)
-					)
-				)
-				(text "Y"
-					(at 2.286 -3.81 0)
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-						(justify right)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -7.62 0)
-					(length 2.54)
-					(name "A/B"
+					(name "B/A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13439,12 +13450,6 @@
 		(uuid "1b94c028-15ba-4b64-bfe3-1d442e8f647c")
 	)
 	(junction
-		(at 41.91 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1fad795d-8ed2-4f2b-9c5b-5b193d3d9b38")
-	)
-	(junction
 		(at 78.74 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13593,6 +13598,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d62af7a7-815b-443f-82ee-547911cbfaef")
+	)
+	(junction
+		(at 41.91 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6d98a23-3717-4e11-bd29-4d36b86d5c04")
 	)
 	(junction
 		(at 248.92 133.35)
@@ -14363,16 +14374,6 @@
 			(type default)
 		)
 		(uuid "3018a43a-b385-424b-a6c5-b53579e1e5ae")
-	)
-	(wire
-		(pts
-			(xy 41.91 120.65) (xy 41.91 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3038a93f-d08c-49bb-bca4-0931d9cf60af")
 	)
 	(wire
 		(pts
@@ -17306,6 +17307,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 120.65) (xy 41.91 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67e9e9e-fa35-449f-9f04-f9e9c6af4406")
+	)
+	(wire
+		(pts
 			(xy 191.77 107.95) (xy 195.58 107.95)
 		)
 		(stroke
@@ -17346,7 +17357,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 120.65) (xy 41.91 124.46)
+			(xy 41.91 116.84) (xy 41.91 120.65)
 		)
 		(stroke
 			(width 0)
@@ -18196,7 +18207,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 191.77 201.93 180)
 		(fields_autoplaced yes)
@@ -18208,7 +18219,7 @@
 		)
 		(uuid "32047c9d-9c53-4da2-b959-733cfc934b69")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.2274 201.93 0)
+			(at 165.9855 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19472,7 +19483,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 106.68 107.95 180)
 		(fields_autoplaced yes)
@@ -19484,7 +19495,7 @@
 		)
 		(uuid "86209c88-151c-4916-9194-3d6b8897a170")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.1374 107.95 0)
+			(at 80.8955 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19604,7 +19615,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 191.77 107.95 180)
 		(fields_autoplaced yes)
@@ -19616,7 +19627,7 @@
 		)
 		(uuid "903dfd19-f7c8-4e74-a87f-d9aa5af67555")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.2274 107.95 0)
+			(at 165.9855 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19978,7 +19989,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 276.86 201.93 180)
 		(fields_autoplaced yes)
@@ -19990,7 +20001,7 @@
 		)
 		(uuid "b0dfedb3-cf76-406d-a77a-edfa8f9d0000")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.3174 201.93 0)
+			(at 251.0755 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20264,7 +20275,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 361.95 201.93 180)
 		(fields_autoplaced yes)
@@ -20276,7 +20287,7 @@
 		)
 		(uuid "c7d92cf5-d79e-49b4-b765-8b702784471e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 201.93 0)
+			(at 336.1655 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20352,7 +20363,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 361.95 107.95 180)
 		(fields_autoplaced yes)
@@ -20364,7 +20375,7 @@
 		)
 		(uuid "d07d5792-14a3-46ea-bbb2-8ecbcdf4f3b0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 107.95 0)
+			(at 336.1655 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20660,7 +20671,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 106.68 201.93 180)
 		(fields_autoplaced yes)
@@ -20672,7 +20683,7 @@
 		)
 		(uuid "f1196162-9683-4235-a8e9-d79bbffd48f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.1374 201.93 0)
+			(at 80.8955 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20858,7 +20869,7 @@
 			)
 		)
 	)
-	(global_label "{slash}RAM_CHR_Enable{E21}"
+	(global_label "+RAM_CHR_Enable{E21}"
 		(shape input)
 		(at 276.86 107.95 180)
 		(fields_autoplaced yes)
@@ -20870,7 +20881,7 @@
 		)
 		(uuid "fbe4489f-6c0f-4164-a94c-de70788eb2ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.3174 107.95 0)
+			(at 251.0755 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20923,7 +20934,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 359.41 162.56 0)
 			(do_not_autoplace yes)
 			(effects
@@ -21314,7 +21325,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_8")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 370.84 194.31 0)
 		(unit 1)
@@ -21952,7 +21962,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_6")
+		(lib_name "Multiplexer_2to1_1")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 200.66 194.31 0)
 		(unit 1)
@@ -22023,80 +22033,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "E23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MMC6:XOR_2")
-		(at 35.56 120.65 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2704b858-01c8-4192-a8da-7e218955dad3")
-		(property "Reference" "E2"
-			(at 35.56 116.332 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "XOR_2"
-			(at 35.56 120.65 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 35.56 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "4a691382-9d9a-48d1-97dc-59053934c344")
-		)
-		(pin ""
-			(uuid "c00902db-189e-4828-9ac0-e95292127ba7")
-		)
-		(pin ""
-			(uuid "d1e7b02c-8642-44c0-85c6-1e2d3b1e1fb3")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "E2")
 					(unit 1)
 				)
 			)
@@ -22184,7 +22120,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_7")
+		(lib_name "Multiplexer_2to1_2")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 285.75 194.31 0)
 		(unit 1)
@@ -22596,7 +22532,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 359.41 68.58 0)
 			(do_not_autoplace yes)
 			(effects
@@ -22744,7 +22680,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_3")
+		(lib_name "Multiplexer_2to1_6")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 285.75 100.33 0)
 		(unit 1)
@@ -22902,6 +22838,80 @@
 		)
 	)
 	(symbol
+		(lib_id "MMC6:XNOR_2")
+		(at 35.56 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6727f8d3-2fdf-4d0b-b474-65327accb6bc")
+		(property "Reference" "E2"
+			(at 35.56 116.332 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "XNOR_2"
+			(at 35.56 120.65 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin ""
+			(uuid "7d8d3447-d1b8-447a-8ee9-477570c3e4f4")
+		)
+		(pin ""
+			(uuid "b20ca4dc-a7c6-4421-9624-772305be5a0a")
+		)
+		(pin ""
+			(uuid "3d8be4c8-5d8f-427c-9518-c45d15f9df58")
+		)
+		(instances
+			(project ""
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "E2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_6_4")
 		(lib_id "MMC6:NAND_6")
 		(at 104.14 162.56 0)
@@ -22922,7 +22932,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 104.14 162.56 0)
 			(do_not_autoplace yes)
 			(effects
@@ -23070,7 +23080,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_2")
+		(lib_name "Multiplexer_2to1_3")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 200.66 100.33 0)
 		(unit 1)
@@ -23387,6 +23397,75 @@
 		)
 	)
 	(symbol
+		(lib_id "MMC6:BUFFER")
+		(at 45.72 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7b547272-bd5b-4bf2-9e7b-f3b3075eda06")
+		(property "Reference" "B3"
+			(at 45.72 121.158 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "BUFFER"
+			(at 48.514 125.73 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mm"
+			(at 45.466 124.46 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "654e8a7e-5c5e-446b-a2f9-234f71c59c93")
+		)
+		(pin ""
+			(uuid "d25ad8d0-9006-4c61-b2ce-bfbbe37d3a03")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "B3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_3_3")
 		(lib_id "MMC6:NAND_3")
 		(at 341.63 50.8 0)
@@ -23485,7 +23564,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 104.14 68.58 0)
 			(do_not_autoplace yes)
 			(effects
@@ -23630,7 +23709,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_1")
+		(lib_name "Multiplexer_2to1_5")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 115.57 100.33 0)
 		(unit 1)
@@ -23701,78 +23780,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "BUFFER_1")
-		(lib_id "MMC6:BUFFER")
-		(at 45.72 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92699ac2-38b5-46b9-a8e5-d82adfe9b92e")
-		(property "Reference" "B4"
-			(at 45.72 113.538 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? WM"
-			(at 48.514 118.11 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "eedbed2d-dc3c-4019-b51c-facbb58d1643")
-		)
-		(pin ""
-			(uuid "8d23c13b-d439-4467-b708-0968773aea76")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "B4")
 					(unit 1)
 				)
 			)
@@ -23938,7 +23945,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Multiplexer_2to1_5")
+		(lib_name "Multiplexer_2to1_7")
 		(lib_id "MMC6:Multiplexer_2to1")
 		(at 115.57 194.31 0)
 		(unit 1)
@@ -24034,7 +24041,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 274.32 68.58 0)
 			(do_not_autoplace yes)
 			(effects
@@ -24121,7 +24128,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 189.23 162.56 0)
 			(do_not_autoplace yes)
 			(effects
@@ -24263,6 +24270,75 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "E13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MMC6:INVERT")
+		(at 46.99 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a069b0c3-151b-4c7f-b55b-c7f1b0f5b3b6")
+		(property "Reference" "B4"
+			(at 46.482 113.538 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "INVERT"
+			(at 48.26 118.11 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "WM"
+			(at 45.466 116.84 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "4fd5b16d-a3a5-460f-81fc-934f2c256c1b")
+		)
+		(pin ""
+			(uuid "b82dc559-04ca-46ef-9d32-c88786f2adeb")
+		)
+		(instances
+			(project ""
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "B4")
 					(unit 1)
 				)
 			)
@@ -24529,7 +24605,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 189.23 68.58 0)
 			(do_not_autoplace yes)
 			(effects
@@ -24852,7 +24928,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? [TP]"
+		(property "Value" "NAND_6"
 			(at 274.32 162.56 0)
 			(do_not_autoplace yes)
 			(effects
@@ -24994,78 +25070,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "INVERT_12")
-		(lib_id "MMC6:INVERT")
-		(at 46.99 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b5fc4ede-32c1-4e79-81ad-a98b99febc2c")
-		(property "Reference" "B3"
-			(at 46.482 121.158 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? Mm"
-			(at 48.26 125.73 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 46.99 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "7f5435fe-9227-4e10-b4ba-68bbe5fe7550")
-		)
-		(pin ""
-			(uuid "39c4d020-fb33-4f81-af61-0909ef9a7af0")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "B3")
 					(unit 1)
 				)
 			)

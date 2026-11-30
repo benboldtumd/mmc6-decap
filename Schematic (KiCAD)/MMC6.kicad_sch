@@ -1395,128 +1395,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "INVERT_13"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -0.508 3.302 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "INVERT"
-				(at 1.27 -1.27 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "INVERT_13_0_1"
-				(polyline
-					(pts
-						(xy -2.54 1.905) (xy -2.54 -1.905) (xy 0.635 0) (xy -2.54 1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "INVERT_13_1_1"
-				(circle
-					(center 1.27 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 3.81 0 180)
-					(length 1.905)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "INVERT_14"
 			(pin_numbers
 				(hide yes)
@@ -2981,243 +2859,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMC6:AND_6"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.318 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "AND_6"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "AND_6_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 6.985)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 -6.985)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "AND_6_1_1"
-				(polyline
-					(pts
-						(xy 0.635 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy 0.635 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 2.54) (xy 3.175 2.54) (xy 3.175 -2.54) (xy 0.635 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 6.35 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 3.81 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 1.27 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -1.27 0)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -6.35 0)
-					(length 2.54)
-					(name "F"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MMC6:AOI_22"
 			(pin_numbers
 				(hide yes)
@@ -3489,6 +3130,129 @@
 						(effects
 							(font
 								(size 0.635 0.635)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MMC6:BUFFER"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.302 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "BUFFER"
+				(at 2.794 -1.27 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BUFFER_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.905) (xy -1.27 -1.905) (xy 1.905 0) (xy -1.27 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BUFFER_1_1"
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -3793,174 +3557,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMC6:NAND_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.826 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "NAND_3"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NAND_3_1_1"
-				(polyline
-					(pts
-						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 3.175) (xy 3.175 3.175) (xy 3.175 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MMC6:NAND_4"
 			(pin_numbers
 				(hide yes)
@@ -4173,7 +3769,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MMC6:NOR_2"
+		(symbol "MMC6:NAND_6"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4194,7 +3790,7 @@
 					(justify top)
 				)
 			)
-			(property "Value" "NOR_2"
+			(property "Value" "NAND_6"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -4230,10 +3826,22 @@
 					(hide yes)
 				)
 			)
-			(symbol "NOR_2_0_1"
-				(bezier
+			(symbol "NAND_6_0_1"
+				(polyline
 					(pts
-						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
+						(xy -2.54 2.54) (xy -2.54 6.985)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -6.985)
 					)
 					(stroke
 						(width 0)
@@ -4244,10 +3852,22 @@
 					)
 				)
 			)
-			(symbol "NOR_2_1_1"
+			(symbol "NAND_6_1_1"
+				(polyline
+					(pts
+						(xy 0.635 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy 0.635 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(bezier
 					(pts
-						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
+						(xy 0.635 2.54) (xy 3.175 2.54) (xy 3.175 -2.54) (xy 0.635 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -4269,8 +3889,8 @@
 					)
 				)
 				(pin input line
-					(at -5.08 1.27 0)
-					(length 2.5908)
+					(at -5.08 6.35 0)
+					(length 2.54)
 					(name "A"
 						(effects
 							(font
@@ -4287,9 +3907,251 @@
 					)
 				)
 				(pin input line
-					(at -5.08 -1.27 0)
-					(length 2.5908)
+					(at -5.08 3.81 0)
+					(length 2.54)
 					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -3.81 0)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -6.35 0)
+					(length 2.54)
+					(name "F"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MMC6:NOR_3"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.826 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_3"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_3_0_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy -1.905 1.905) (xy -1.905 -1.905) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_3_1_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy 4.445 3.175) (xy 4.445 -3.175) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.794)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.286)
+					(name "C"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4536,147 +4398,6 @@
 				)
 				(pin output line
 					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MMC6:OR_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.318 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "OR_2"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "OR_2_0_1"
-				(bezier
-					(pts
-						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "OR_2_1_1"
-				(bezier
-					(pts
-						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 1.27 0)
-					(length 2.5908)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -1.27 0)
-					(length 2.5908)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 5.08 0 180)
 					(length 2.54)
 					(name "X"
 						(effects
@@ -6346,174 +6067,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "NAND_3_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.826 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "NAND_3"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NAND_3_1_1_1"
-				(polyline
-					(pts
-						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 3.175) (xy 3.175 3.175) (xy 3.175 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "NAND_3_10"
 			(pin_numbers
 				(hide yes)
@@ -6850,174 +6403,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "NAND_3_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.826 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "NAND_3"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NAND_3_2_1_1"
-				(polyline
-					(pts
-						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 3.175) (xy 3.175 3.175) (xy 3.175 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "NAND_3_21"
 			(pin_numbers
 				(hide yes)
@@ -7076,342 +6461,6 @@
 				)
 			)
 			(symbol "NAND_3_21_1_1"
-				(polyline
-					(pts
-						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 3.175) (xy 3.175 3.175) (xy 3.175 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "NAND_3_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.826 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "NAND_3"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NAND_3_3_1_1"
-				(polyline
-					(pts
-						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.635 3.175) (xy 3.175 3.175) (xy 3.175 -3.175) (xy 0.635 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.635)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "X"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "NAND_3_4"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 4.826 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "NAND_3"
-				(at 0 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NAND_3_4_1_1"
 				(polyline
 					(pts
 						(xy 0.635 3.175) (xy -2.54 3.175) (xy -2.54 -3.175) (xy 0.635 -3.175)
@@ -9274,7 +8323,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "NOR_2_7"
+		(symbol "NOR_2_8"
 			(pin_numbers
 				(hide yes)
 			)
@@ -9331,7 +8380,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "NOR_2_7_0_1"
+			(symbol "NOR_2_8_0_1"
 				(bezier
 					(pts
 						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
@@ -9345,7 +8394,7 @@
 					)
 				)
 			)
-			(symbol "NOR_2_7_1_1"
+			(symbol "NOR_2_8_1_1"
 				(bezier
 					(pts
 						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
@@ -9426,7 +8475,839 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OR_2_1"
+		(symbol "NOR_2_9"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.318 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_2"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_2_9_0_1"
+				(bezier
+					(pts
+						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_2_9_1_1"
+				(bezier
+					(pts
+						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 1.27 0)
+					(length 2.5908)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.5908)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NOR_3_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.826 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_3"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_3_1_0_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy -1.905 1.905) (xy -1.905 -1.905) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_3_1_1_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy 4.445 3.175) (xy 4.445 -3.175) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.794)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.286)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NOR_3_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.826 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_3"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_3_2_0_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy -1.905 1.905) (xy -1.905 -1.905) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_3_2_1_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy 4.445 3.175) (xy 4.445 -3.175) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.794)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.286)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NOR_3_3"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.826 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_3"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_3_3_0_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy -1.905 1.905) (xy -1.905 -1.905) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_3_3_1_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy 4.445 3.175) (xy 4.445 -3.175) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.794)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.286)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "NOR_3_4"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.826 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "NOR_3"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NOR_3_4_0_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy -1.905 1.905) (xy -1.905 -1.905) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NOR_3_4_1_1"
+				(bezier
+					(pts
+						(xy -3.175 3.175) (xy 4.445 3.175) (xy 4.445 -3.175) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.794)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.286)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OR_2_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -9483,7 +9364,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "OR_2_1_0_1"
+			(symbol "OR_2_2_0_1"
 				(bezier
 					(pts
 						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
@@ -9497,7 +9378,148 @@
 					)
 				)
 			)
-			(symbol "OR_2_1_1_1"
+			(symbol "OR_2_2_1_1"
+				(bezier
+					(pts
+						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 1.27 0)
+					(length 2.5908)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.5908)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OR_2_3"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 4.318 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+			)
+			(property "Value" "OR_2"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "OR_2_3_0_1"
+				(bezier
+					(pts
+						(xy -3.175 2.54) (xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "OR_2_3_1_1"
 				(bezier
 					(pts
 						(xy -3.175 2.54) (xy 4.445 2.54) (xy 4.445 -2.54) (xy -3.175 -2.54)
@@ -9693,6 +9715,12 @@
 		(uuid "0a5a3e77-3f65-441f-8715-8a7a45c6ee39")
 	)
 	(junction
+		(at 144.78 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1968a6de-b80b-4be4-8741-3763fce891bf")
+	)
+	(junction
 		(at 356.87 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9727,12 +9755,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad78ddfe-a50e-4672-bdfd-dca2c70e0e87")
-	)
-	(junction
-		(at 144.78 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "af99ffd7-e575-400d-8b29-862aab123ebe")
 	)
 	(junction
 		(at 374.65 148.59)
@@ -9898,7 +9920,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 137.16) (xy 144.78 140.97)
+			(xy 143.51 137.16) (xy 143.51 140.97)
 		)
 		(stroke
 			(width 0)
@@ -10870,7 +10892,7 @@
 			)
 		)
 	)
-	(global_label "Output_Pin_Enable_2{B10}"
+	(global_label "{slash}Output_Pin_Enable_2{B10}"
 		(shape output)
 		(at 153.67 190.5 0)
 		(fields_autoplaced yes)
@@ -10882,7 +10904,7 @@
 		)
 		(uuid "0a117632-df50-4308-92b8-3a0492d95e1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.7524 190.5 0)
+			(at 183.0829 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10892,7 +10914,7 @@
 			)
 		)
 	)
-	(global_label "Input_and_BiDir_Pin_Enable{B12}"
+	(global_label "+Input_and_BiDir_Pin_Enable{B12}"
 		(shape output)
 		(at 153.67 177.8 0)
 		(fields_autoplaced yes)
@@ -10904,7 +10926,7 @@
 		)
 		(uuid "0f9e7706-e685-4ddf-9ede-0165a901feee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.0419 177.8 0)
+			(at 189.6143 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11224,7 +11246,7 @@
 	)
 	(global_label "M2_Input_Pin"
 		(shape input)
-		(at 144.78 134.62 180)
+		(at 143.51 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11234,7 +11256,7 @@
 		)
 		(uuid "30bce363-7bd9-4372-a0b9-c0107968ca9a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.3974 134.62 0)
+			(at 128.1274 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11906,7 +11928,7 @@
 	)
 	(global_label "{slash}M2_Delay_38{G6}"
 		(shape input)
-		(at 133.35 142.24 180)
+		(at 132.08 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11916,7 +11938,7 @@
 		)
 		(uuid "79c4f96f-0952-4bfc-80c8-c8c2a080478e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7059 142.24 0)
+			(at 111.4359 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12322,9 +12344,9 @@
 			)
 		)
 	)
-	(global_label "F21_Delay_8{D38}"
+	(global_label "{slash}M2_Delay_F21+8{D38}"
 		(shape input)
-		(at 133.35 139.7 180)
+		(at 132.08 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12334,7 +12356,7 @@
 		)
 		(uuid "987ee354-154b-4d50-a44a-8e2ed539c868")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.1897 139.7 0)
+			(at 106.3559 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12346,7 +12368,7 @@
 	)
 	(global_label "CPU_A13_Pin"
 		(shape input)
-		(at 144.78 129.54 180)
+		(at 143.51 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12356,7 +12378,7 @@
 		)
 		(uuid "98a6723a-9e25-4a6b-8604-142bd331c11e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.4577 129.54 0)
+			(at 128.1877 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12390,7 +12412,7 @@
 	)
 	(global_label "CPU_A12_Pin"
 		(shape input)
-		(at 144.78 132.08 180)
+		(at 143.51 132.08 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12400,7 +12422,7 @@
 		)
 		(uuid "9a369cd1-66a3-44c5-ad5b-6d437f727a8e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.4577 132.08 0)
+			(at 128.1877 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12588,7 +12610,7 @@
 	)
 	(global_label "CPU_A14_Pin"
 		(shape input)
-		(at 144.78 127 180)
+		(at 143.51 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12598,7 +12620,7 @@
 		)
 		(uuid "a56f771a-6f68-4b5a-b20e-4bdf73884e8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.4577 127 0)
+			(at 128.1877 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12806,7 +12828,7 @@
 			)
 		)
 	)
-	(global_label "Output_Pin_Enable_1{B10}"
+	(global_label "{slash}Output_Pin_Enable_1{B10}"
 		(shape output)
 		(at 153.67 184.15 0)
 		(fields_autoplaced yes)
@@ -12818,7 +12840,7 @@
 		)
 		(uuid "b5db4865-6cfe-4f3b-9937-87d4d3c98d5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.7524 184.15 0)
+			(at 183.0829 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13114,7 +13136,7 @@
 			)
 		)
 	)
-	(global_label "+$A001.5{H16}"
+	(global_label "{slash}$A001.5{H16}"
 		(shape input)
 		(at 143.51 147.32 180)
 		(fields_autoplaced yes)
@@ -13126,7 +13148,7 @@
 		)
 		(uuid "c93d4aa1-fa4c-40c7-a782-a17996e1e652")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.7686 147.32 0)
+			(at 126.0105 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13400,7 +13422,7 @@
 			)
 		)
 	)
-	(global_label "+$A001.7{H15}"
+	(global_label "{slash}$A001.7{H15}"
 		(shape input)
 		(at 143.51 149.86 180)
 		(fields_autoplaced yes)
@@ -13412,7 +13434,7 @@
 		)
 		(uuid "e3d3ce50-f455-4bdb-b486-1790b4b852c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.7686 149.86 0)
+			(at 126.0105 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13556,7 +13578,7 @@
 	)
 	(global_label "{slash}ROMSEL_Pin"
 		(shape input)
-		(at 144.78 124.46 180)
+		(at 143.51 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13566,7 +13588,7 @@
 		)
 		(uuid "f4c3e8f5-32e3-4782-a53b-f2a6c8b34741")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.0344 124.46 0)
+			(at 127.7644 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13971,6 +13993,155 @@
 		)
 	)
 	(symbol
+		(lib_name "NOR_3_3")
+		(lib_id "MMC6:NOR_3")
+		(at 382.27 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10bd1912-2d3a-444d-a1da-386e138aeb09")
+		(property "Reference" "A35"
+			(at 382.27 157.734 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_3"
+			(at 382.27 162.56 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 382.27 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IK"
+			(at 382.27 163.83 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "72904db8-d484-46a7-898f-5a2e1fbca672")
+		)
+		(pin ""
+			(uuid "cb740ba5-e49b-41df-b550-8f695e23cd5c")
+		)
+		(pin ""
+			(uuid "4f636916-30be-4ba7-af79-c73159edca56")
+		)
+		(pin ""
+			(uuid "39fe8623-31fc-4134-b7ad-ffb1da7bf4a7")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "A35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NOR_2_3")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1cd53d35-950e-41e3-9083-00c71df4ed82")
+		(property "Reference" "E44"
+			(at 64.77 221.742 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_2"
+			(at 64.77 226.06 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "ln 17"
+			(at 64.262 227.33 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "fcd5cc4a-ecfe-43f7-9855-d8afe13df283")
+		)
+		(pin ""
+			(uuid "db379fa2-5c70-44c5-8185-290c059df373")
+		)
+		(pin ""
+			(uuid "e45c0e4a-d9fa-4b09-b3b3-81b7c747cbcd")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "E44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_3_11")
 		(lib_id "MMC6:NAND_3")
 		(at 53.34 194.31 0)
@@ -14043,6 +14214,82 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
 					(reference "J31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NOR_3_4")
+		(lib_id "MMC6:NOR_3")
+		(at 382.27 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ee6b891-477e-4dd3-86e7-865800009436")
+		(property "Reference" "A34"
+			(at 382.27 174.244 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_3"
+			(at 382.27 179.07 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 382.27 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IK"
+			(at 382.27 180.34 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "3d079210-b1af-4380-9f1c-a422479943ad")
+		)
+		(pin ""
+			(uuid "e9be6250-6d71-4f7c-89e7-68582a222d0a")
+		)
+		(pin ""
+			(uuid "356da75d-78fe-4ae9-82a8-bd746aedce95")
+		)
+		(pin ""
+			(uuid "1be2dc44-997e-44ec-a646-320aab24f145")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "A34")
 					(unit 1)
 				)
 			)
@@ -14127,18 +14374,17 @@
 		)
 	)
 	(symbol
-		(lib_name "NOR_2_2")
+		(lib_name "NOR_2_9")
 		(lib_id "MMC6:NOR_2")
-		(at 64.77 180.34 0)
+		(at 64.77 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20424d06-1ac9-44a0-a239-141c36d6ee3d")
-		(property "Reference" "E42"
-			(at 64.77 176.022 0)
+		(uuid "2071eebf-2ee1-4da9-85f9-cc385dfead08")
+		(property "Reference" "E38"
+			(at 64.77 112.522 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -14147,8 +14393,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "ln 17"
-			(at 64.77 180.34 0)
+		(property "Value" "NOR_2"
+			(at 64.77 116.84 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -14157,7 +14403,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 180.34 0)
+			(at 64.77 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14166,7 +14412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 180.34 0)
+			(at 64.77 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14174,28 +14420,27 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 64.77 180.34 0)
+		(property "Description" "ln 17"
+			(at 64.262 118.11 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "adef410f-cb0c-45b8-88fb-0aec327437ad")
+			(uuid "ae7fdd61-2664-4f26-9b37-d6d54e29d8f0")
 		)
 		(pin ""
-			(uuid "fb5455c3-f6bb-4d52-a5d8-178d926f7f50")
+			(uuid "30fb04fc-08b5-4727-b42d-3698ea888d71")
 		)
 		(pin ""
-			(uuid "a85fdea2-4702-4ef2-bd33-c86bec4c675c")
+			(uuid "9095e32b-79a5-4f0c-9eef-900f2e833591")
 		)
 		(instances
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E42")
+					(reference "E38")
 					(unit 1)
 				)
 			)
@@ -14280,81 +14525,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NOR_2_3")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 210.82 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2656016b-fe40-4848-910d-cb794704afcd")
-		(property "Reference" "E43"
-			(at 64.77 206.502 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "ln 17"
-			(at 64.77 210.82 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "5dd81af9-b583-4d34-a444-dc849fb75682")
-		)
-		(pin ""
-			(uuid "ccd5aa5f-6b18-436e-ad9c-189eaf7d33e2")
-		)
-		(pin ""
-			(uuid "3c105f4f-9960-4d97-a655-88f99b647df2")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_2_1")
 		(lib_id "MMC6:NAND_2")
 		(at 365.76 179.07 0)
@@ -14424,6 +14594,79 @@
 			(project ""
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
 					(reference "B38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NOR_2_6")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 180.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c7d572d-7561-4be4-b8d1-3b388538c48a")
+		(property "Reference" "E42"
+			(at 64.77 176.022 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_2"
+			(at 64.77 180.34 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "ln 17"
+			(at 64.262 181.61 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "0d05b8a0-5700-4610-b64f-633bd8f7872f")
+		)
+		(pin ""
+			(uuid "b2cef6c3-ad19-4e7e-8b91-40e8743c6db2")
+		)
+		(pin ""
+			(uuid "e8bb8c8e-5d49-4e45-b861-61849f523a64")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "E42")
 					(unit 1)
 				)
 			)
@@ -14651,6 +14894,152 @@
 		)
 	)
 	(symbol
+		(lib_name "NOR_2_5")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a207c90-822a-40b1-a1c2-7d393dadb2b7")
+		(property "Reference" "J29"
+			(at 64.77 191.262 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_2"
+			(at 64.77 195.58 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "ln 17"
+			(at 64.262 196.85 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "9f7a9ac1-95c3-40a7-b13b-64c6e8ea54d3")
+		)
+		(pin ""
+			(uuid "86ee97d8-9902-4751-8189-e7bcb555bfc2")
+		)
+		(pin ""
+			(uuid "fc0fcbfa-3473-4bb5-b0b7-863440e1e28c")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "J29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NOR_2_1")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b12fd7f-d1f4-4ec2-8b39-b8d0f8df92f0")
+		(property "Reference" "E40"
+			(at 64.77 127.762 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_2"
+			(at 64.77 132.08 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "ln 17"
+			(at 64.262 133.35 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "d0b3a2d3-c1c0-4e86-9ecd-e83902be764e")
+		)
+		(pin ""
+			(uuid "c2bc435e-961a-4de9-8dac-1d392f19e112")
+		)
+		(pin ""
+			(uuid "3a7c3e78-db8e-4bd5-bbcf-3f398a17a1ef")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "E40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "INVERT_8")
 		(lib_id "MMC6:INVERT")
 		(at 154.94 38.1 0)
@@ -14717,6 +15106,75 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
 					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MMC6:BUFFER")
+		(at 139.7 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "56484e8c-2f2b-4da9-a511-7bd282943349")
+		(property "Reference" "B12"
+			(at 139.7 174.498 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "BUFFER"
+			(at 142.494 179.07 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mm"
+			(at 139.446 177.8 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "e771eef0-7186-4be2-8056-04692f24839d")
+		)
+		(pin ""
+			(uuid "98a79355-c943-4bf0-aaf3-c001c0cfdff8")
+		)
+		(instances
+			(project ""
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "B12")
 					(unit 1)
 				)
 			)
@@ -14801,81 +15259,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NOR_2_5")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 226.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58f75bf2-edbd-4ca9-ad9f-700fcba7de98")
-		(property "Reference" "E44"
-			(at 64.77 221.742 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "ln 17"
-			(at 64.77 226.06 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 226.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 226.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 226.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "8679d6c0-7c5a-4041-8c2d-7ab1276b1099")
-		)
-		(pin ""
-			(uuid "e4fb8065-3a3b-468a-b830-da7d0607eaf8")
-		)
-		(pin ""
-			(uuid "13ddf1fa-32dd-47dc-a417-c2f3ad93e542")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_2_3")
 		(lib_id "MMC6:NAND_2")
 		(at 365.76 162.56 0)
@@ -14945,80 +15328,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
 					(reference "B39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MMC6:OR_2")
-		(at 148.59 217.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60d5bce9-4f4a-4a1c-afdf-fbf2131f065b")
-		(property "Reference" "E45"
-			(at 148.59 212.852 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? YU OR"
-			(at 148.59 217.17 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 148.59 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "84f0f5d2-8eac-45f3-921f-5e4ce07d979e")
-		)
-		(pin ""
-			(uuid "32842df7-5587-49ca-8224-f896c17eb16b")
-		)
-		(pin ""
-			(uuid "adc47352-34ad-4fe1-ada9-8e9a6fd098e5")
-		)
-		(instances
-			(project ""
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E45")
 					(unit 1)
 				)
 			)
@@ -15481,156 +15790,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NOR_2_7")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 195.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6dc6be0f-c8b3-47a8-8fa9-8ba077796ca8")
-		(property "Reference" "J29"
-			(at 64.77 191.262 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "ln 17"
-			(at 64.77 195.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "b76474b4-e576-4f07-a8b7-a2c1cd8513ae")
-		)
-		(pin ""
-			(uuid "2bc561e0-f717-4125-bfc2-73eaa6429f29")
-		)
-		(pin ""
-			(uuid "e14babb0-1d0e-439a-bf0a-571952a92d4d")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "J29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "OR_2_1")
-		(lib_id "MMC6:OR_2")
-		(at 148.59 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ff1014b-b362-4329-80c1-e4b35544253c")
-		(property "Reference" "H14"
-			(at 148.59 144.272 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? YU OR"
-			(at 148.59 148.59 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 148.59 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "27f45d37-6092-46ef-9560-b50f50172363")
-		)
-		(pin ""
-			(uuid "2c18c329-ed99-497b-91b0-f756bcf08c86")
-		)
-		(pin ""
-			(uuid "ae382df6-870c-4d56-991e-d1311fb50fd8")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "H14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "INVERT_10")
 		(lib_id "MMC6:INVERT")
 		(at 212.09 44.45 0)
@@ -15798,7 +15957,7 @@
 	(symbol
 		(lib_name "NAND_2_15")
 		(lib_id "MMC6:NAND_2")
-		(at 138.43 140.97 0)
+		(at 137.16 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15807,7 +15966,7 @@
 		(fields_autoplaced yes)
 		(uuid "79f9dae4-7b58-4856-89fd-ef8523b381ca")
 		(property "Reference" "G9"
-			(at 138.43 136.652 0)
+			(at 137.16 136.652 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -15817,7 +15976,7 @@
 			)
 		)
 		(property "Value" "NAND_2"
-			(at 138.43 140.97 0)
+			(at 137.16 140.97 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -15826,7 +15985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 140.97 0)
+			(at 137.16 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15835,7 +15994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 140.97 0)
+			(at 137.16 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15844,7 +16003,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 138.43 140.97 0)
+			(at 137.16 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16087,17 +16246,17 @@
 		)
 	)
 	(symbol
-		(lib_id "MMC6:NAND_3")
-		(at 382.27 162.56 0)
+		(lib_name "NOR_2_8")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84169548-a718-4b80-8269-3f6ee0a03d9e")
-		(property "Reference" "A35"
-			(at 382.27 157.734 0)
+		(uuid "861bb8b5-d7eb-4ebd-90cb-ccca687fade0")
+		(property "Reference" "E29"
+			(at 64.77 143.002 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -16106,8 +16265,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? IK 3"
-			(at 382.27 162.56 0)
+		(property "Value" "NOR_2"
+			(at 64.77 147.32 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -16116,7 +16275,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 162.56 0)
+			(at 64.77 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16125,7 +16284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 162.56 0)
+			(at 64.77 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16133,262 +16292,27 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 382.27 162.56 0)
+		(property "Description" "ln 17"
+			(at 64.262 148.59 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "bf70ffd5-39d7-462a-908d-676b0b37bbd4")
+			(uuid "899dd9cf-4585-47cb-9ac6-a2dec61c11ff")
 		)
 		(pin ""
-			(uuid "74bf5e67-7103-43bb-96ca-d5baf83b1a96")
+			(uuid "13e3b30c-f151-4b06-96d8-ca5c3ef05816")
 		)
 		(pin ""
-			(uuid "0accf1cf-8955-4957-a0f0-5cc5610c57e9")
-		)
-		(pin ""
-			(uuid "e5da9397-d922-4842-b525-cd197c3e384b")
+			(uuid "22072476-f2a4-4c65-8eac-e8029dd3f8cb")
 		)
 		(instances
 			(project ""
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "A35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_3_2")
-		(lib_id "MMC6:NAND_3")
-		(at 382.27 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "85007fb7-f57c-41ce-b102-61a9e145fe07")
-		(property "Reference" "A33"
-			(at 382.27 124.714 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? IK 3"
-			(at 382.27 129.54 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 382.27 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 382.27 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 382.27 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "4d938c3f-a5cb-447c-9f90-a0d2a3f31d3a")
-		)
-		(pin ""
-			(uuid "fcc579d2-c206-4786-ada2-b9e93e16a956")
-		)
-		(pin ""
-			(uuid "7ebd6bf7-c8a9-449a-9b92-46e30131a1ee")
-		)
-		(pin ""
-			(uuid "d547e14f-9371-45ec-bb59-5518d9a413c1")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "A33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_3_3")
-		(lib_id "MMC6:NAND_3")
-		(at 382.27 146.05 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "889a30b9-d7e8-460e-9497-3df250d53481")
-		(property "Reference" "A31"
-			(at 382.27 141.224 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? IK 3"
-			(at 382.27 146.05 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 382.27 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 382.27 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 382.27 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "fb4d995a-a5d7-45e2-a966-377b4cc0e428")
-		)
-		(pin ""
-			(uuid "372a6d7b-14a6-4125-af88-9d0678392d9a")
-		)
-		(pin ""
-			(uuid "ba4f2884-4a78-45a0-b576-487da7d29757")
-		)
-		(pin ""
-			(uuid "ca825b26-c5b3-4da1-8bf1-422c04ac2565")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "A31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NOR_2_1")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89bd972b-a8b8-462e-ae7f-2c0f172c557c")
-		(property "Reference" "E38"
-			(at 64.77 112.522 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "ln 17"
-			(at 64.77 116.84 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "5b3a6301-1c03-4427-a7ae-99a7d2e0f909")
-		)
-		(pin ""
-			(uuid "ebc7c79a-2898-46b9-8ea8-857a1d92cadb")
-		)
-		(pin ""
-			(uuid "1fead8ed-03a5-4adf-b6f9-ab2a72737544")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E38")
+					(reference "E29")
 					(unit 1)
 				)
 			)
@@ -16622,6 +16546,163 @@
 		)
 	)
 	(symbol
+		(lib_id "MMC6:NAND_6")
+		(at 148.59 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2f7b765-701a-4847-a1e3-52e2831c5b63")
+		(property "Reference" "J11"
+			(at 148.59 126.492 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 148.59 130.81 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "unk K"
+			(at 148.59 132.08 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "06fc4a69-d313-4777-83ca-ef80fb1df314")
+		)
+		(pin ""
+			(uuid "ad017f1d-70bf-42c7-8a3a-d71ea0e61ab1")
+		)
+		(pin ""
+			(uuid "4149968c-2db9-47fa-b23a-b2a756ea8f89")
+		)
+		(pin ""
+			(uuid "9ee3bf73-1590-4999-9105-39bfbdc0dd86")
+		)
+		(pin ""
+			(uuid "7f7d47f7-be63-466e-b9aa-b3d304b73bc3")
+		)
+		(pin ""
+			(uuid "73753660-2bc1-4f73-bb88-454c68577be3")
+		)
+		(pin ""
+			(uuid "aed53996-3626-4382-a3d9-b5746ae334d3")
+		)
+		(instances
+			(project ""
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "OR_2_2")
+		(lib_id "MMC6:OR_2")
+		(at 148.59 217.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a345dc69-1428-4439-904c-30d8e4cd55c6")
+		(property "Reference" "E45"
+			(at 148.59 212.852 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "OR_2"
+			(at 148.59 217.17 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "YU"
+			(at 147.828 218.44 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "f8d2317f-25b6-4001-a6b6-90abfdc71748")
+		)
+		(pin ""
+			(uuid "9dbc8156-5229-4310-865a-d4cba2917a25")
+		)
+		(pin ""
+			(uuid "a176be35-043e-4b55-9b41-e6daad82e026")
+		)
+		(instances
+			(project ""
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "E45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "INVERT_3")
 		(lib_id "MMC6:INVERT")
 		(at 361.95 186.69 0)
@@ -16769,18 +16850,17 @@
 		)
 	)
 	(symbol
-		(lib_name "NOR_2_4")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 132.08 0)
+		(lib_name "OR_2_3")
+		(lib_id "MMC6:OR_2")
+		(at 148.59 148.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac7aeb2d-258a-43d1-bd59-11e5d4e18087")
-		(property "Reference" "E40"
-			(at 64.77 127.762 0)
+		(uuid "b182570e-1ae3-4601-afd0-c85f6d365855")
+		(property "Reference" "H14"
+			(at 148.59 144.272 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -16789,8 +16869,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "ln 17"
-			(at 64.77 132.08 0)
+		(property "Value" "OR_2"
+			(at 148.59 148.59 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -16799,7 +16879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 132.08 0)
+			(at 148.59 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16808,7 +16888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 132.08 0)
+			(at 148.59 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16816,28 +16896,27 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 64.77 132.08 0)
+		(property "Description" "YU"
+			(at 147.828 149.86 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "feed118f-8779-4f7a-b100-5b51e235b245")
+			(uuid "97cbc872-693a-4172-a476-e5e6d4f201b4")
 		)
 		(pin ""
-			(uuid "9587d16a-6f29-43ab-98ca-8ac84af402d1")
+			(uuid "1d23b107-5d17-402b-8c38-2f71fd214332")
 		)
 		(pin ""
-			(uuid "afc3d997-31f5-4134-8e99-7f072b03071b")
+			(uuid "367048c0-0065-4ff0-ba10-bf584edb8832")
 		)
 		(instances
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E40")
+					(reference "H14")
 					(unit 1)
 				)
 			)
@@ -16990,18 +17069,17 @@
 		)
 	)
 	(symbol
-		(lib_name "INVERT_13")
-		(lib_id "MMC6:INVERT")
-		(at 140.97 177.8 0)
+		(lib_name "NOR_2_4")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 163.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c17fb219-6044-4ece-9f00-2e9534527f7c")
-		(property "Reference" "B12"
-			(at 140.462 174.498 0)
+		(uuid "ccd165f9-2ae2-4cdf-b252-4327fafc6071")
+		(property "Reference" "E41"
+			(at 64.77 159.512 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -17010,8 +17088,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? Mm"
-			(at 142.24 179.07 0)
+		(property "Value" "NOR_2"
+			(at 64.77 163.83 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -17020,7 +17098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 177.8 0)
+			(at 64.77 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17029,7 +17107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 177.8 0)
+			(at 64.77 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17037,111 +17115,27 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 140.97 177.8 0)
+		(property "Description" "ln 17"
+			(at 64.262 165.1 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "a39b38a5-0155-4155-8e5b-d09a5b00869a")
+			(uuid "df4f7cfd-76ca-4ac1-92c7-b7e1b16d7ec2")
 		)
 		(pin ""
-			(uuid "065d963a-a0b9-4aaa-95a1-bd0ab00d7346")
+			(uuid "1e9dd5b0-0d83-45d0-a72c-3b973e607bf4")
+		)
+		(pin ""
+			(uuid "277235e1-9acc-422d-b7ec-cdb96fe5cc7b")
 		)
 		(instances
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "B12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MMC6:AND_6")
-		(at 149.86 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd6248ce-4058-4cae-b474-a3639455e841")
-		(property "Reference" "J11"
-			(at 149.86 126.492 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? unk K"
-			(at 149.86 130.81 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "382ed00c-97ca-4498-a34d-cf911769edef")
-		)
-		(pin ""
-			(uuid "963bb5d0-8569-417a-bb3f-58c71928f11a")
-		)
-		(pin ""
-			(uuid "25b6d42e-0dfd-4e9a-a515-7ce2b4939eae")
-		)
-		(pin ""
-			(uuid "410e6a38-bab1-4063-bc29-36af0ac94cb2")
-		)
-		(pin ""
-			(uuid "75d9f55e-6d3f-4b0e-a4b3-5bf14895c0c1")
-		)
-		(pin ""
-			(uuid "12917993-df52-46f2-92d0-dd63d7bfacdd")
-		)
-		(pin ""
-			(uuid "b81cc177-9856-496f-8a42-af7e49bfa3e6")
-		)
-		(instances
-			(project ""
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "J11")
+					(reference "E41")
 					(unit 1)
 				)
 			)
@@ -17300,6 +17294,81 @@
 		)
 	)
 	(symbol
+		(lib_id "MMC6:NOR_3")
+		(at 382.27 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d77bb472-3dcd-43da-bf23-c28908423b19")
+		(property "Reference" "A31"
+			(at 382.27 141.224 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_3"
+			(at 382.27 146.05 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 382.27 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IK"
+			(at 382.27 147.32 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "70728a0a-e047-4eb3-b925-317b483db2ae")
+		)
+		(pin ""
+			(uuid "34b5511e-c890-49b2-b6b3-5c176cf4b9c1")
+		)
+		(pin ""
+			(uuid "2dab7329-ad5c-44a0-9678-254e4116be8b")
+		)
+		(pin ""
+			(uuid "0c2200c0-900b-4ade-a171-650e691cae63")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "A31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_3_6")
 		(lib_id "MMC6:NAND_3")
 		(at 53.34 115.57 0)
@@ -17450,18 +17519,17 @@
 		)
 	)
 	(symbol
-		(lib_name "NAND_3_1")
-		(lib_id "MMC6:NAND_3")
-		(at 382.27 179.07 0)
+		(lib_name "NOR_2_2")
+		(lib_id "MMC6:NOR_2")
+		(at 64.77 210.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e10dfd93-2ddb-4f88-ba0c-88682a16661b")
-		(property "Reference" "A34"
-			(at 382.27 174.244 0)
+		(uuid "e0acb841-f285-4210-bb16-4f1bd071c2d7")
+		(property "Reference" "E43"
+			(at 64.77 206.502 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -17470,8 +17538,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "? IK 3"
-			(at 382.27 179.07 0)
+		(property "Value" "NOR_2"
+			(at 64.77 210.82 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -17480,7 +17548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 179.07 0)
+			(at 64.77 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17489,7 +17557,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 179.07 0)
+			(at 64.77 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17497,31 +17565,27 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 382.27 179.07 0)
+		(property "Description" "ln 17"
+			(at 64.262 212.09 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "37b8f80f-8add-4873-b5ed-d11c6d9406f2")
+			(uuid "ec557ce6-043d-48d1-a222-7432848487de")
 		)
 		(pin ""
-			(uuid "423a3823-0170-453a-8cf1-bc45cf3cdf49")
+			(uuid "ef86401c-15db-4f85-a110-c9431a4e6089")
 		)
 		(pin ""
-			(uuid "4a1effdc-eb6c-4511-8267-589f262d51ee")
-		)
-		(pin ""
-			(uuid "604ec2fd-956c-4ae1-a4f8-87ed78d659c6")
+			(uuid "1e9b3c18-6cd8-4b71-b53a-fe376b4ec902")
 		)
 		(instances
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "A34")
+					(reference "E43")
 					(unit 1)
 				)
 			)
@@ -17606,159 +17670,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NAND_3_4")
-		(lib_id "MMC6:NAND_3")
-		(at 382.27 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9aa2df2-44d2-4d1f-877c-16d7d17c62df")
-		(property "Reference" "B37"
-			(at 382.27 108.204 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "? IK 3"
-			(at 382.27 113.03 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 382.27 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 382.27 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 382.27 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "dfda8e10-cb40-484c-957d-01753930e67f")
-		)
-		(pin ""
-			(uuid "778f6275-a774-4b8d-a723-ba68cf10cde9")
-		)
-		(pin ""
-			(uuid "7e09ec46-3ca4-4ae8-a1a4-28b7c34b2356")
-		)
-		(pin ""
-			(uuid "900fb14d-f640-490e-93f4-e002ea54fead")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "B37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NOR_2_6")
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 163.83 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ecd2bfe2-dcc0-4d87-8796-ce2512c4c14a")
-		(property "Reference" "E41"
-			(at 64.77 159.512 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "ln 17"
-			(at 64.77 163.83 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "907f80c7-5e39-4af8-987b-c9721fe2feb3")
-		)
-		(pin ""
-			(uuid "ef9a09d8-ba6b-442e-8b68-be2ae762c07a")
-		)
-		(pin ""
-			(uuid "1c68d385-09ce-4fda-afe0-5700e0811e5a")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_2_10")
 		(lib_id "MMC6:NAND_2")
 		(at 365.76 105.41 0)
@@ -17828,6 +17739,82 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
 					(reference "A28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NOR_3_2")
+		(lib_id "MMC6:NOR_3")
+		(at 382.27 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f166b077-8df1-4b70-8b73-7223fc11d425")
+		(property "Reference" "B37"
+			(at 382.27 108.204 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NOR_3"
+			(at 382.27 113.03 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 382.27 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IK"
+			(at 382.27 114.3 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "35296dd3-b700-4bf8-8cb4-3b07ce7e6df9")
+		)
+		(pin ""
+			(uuid "6415b4dd-95a5-4a77-91ea-ca5202f557df")
+		)
+		(pin ""
+			(uuid "ec9aa75a-46c0-4813-a235-ee14319ae94a")
+		)
+		(pin ""
+			(uuid "f254e005-9a1b-4d3e-a1a9-b49af7018ead")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
+					(reference "B37")
 					(unit 1)
 				)
 			)
@@ -18061,17 +18048,17 @@
 		)
 	)
 	(symbol
-		(lib_id "MMC6:NOR_2")
-		(at 64.77 147.32 0)
+		(lib_name "NOR_3_1")
+		(lib_id "MMC6:NOR_3")
+		(at 382.27 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb21f16f-05e9-46f8-87c9-81d99e2232ea")
-		(property "Reference" "E29"
-			(at 64.77 143.002 0)
+		(uuid "fe0f59fe-6cc4-4d9f-a329-ca2a18655028")
+		(property "Reference" "A33"
+			(at 382.27 124.714 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -18080,8 +18067,8 @@
 				(justify top)
 			)
 		)
-		(property "Value" "ln 17"
-			(at 64.77 147.32 0)
+		(property "Value" "NOR_3"
+			(at 382.27 129.54 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -18090,7 +18077,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 147.32 0)
+			(at 382.27 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18099,7 +18086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 147.32 0)
+			(at 382.27 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18107,28 +18094,30 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 64.77 147.32 0)
+		(property "Description" "IK"
+			(at 382.27 130.81 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
-			(uuid "027a130c-04a4-400f-b88e-6dd1901e18fb")
+			(uuid "bf5df459-e122-4ee7-9013-b615f0440a38")
 		)
 		(pin ""
-			(uuid "95ab098c-dadd-4dfb-86e6-30f4002c68ef")
+			(uuid "cf1d81f5-aeae-4f69-8a1d-f99893f46973")
 		)
 		(pin ""
-			(uuid "f24e50f9-e398-4270-87dd-de72029b2792")
+			(uuid "0006672c-6c4b-420e-a84a-f8568c61f713")
+		)
+		(pin ""
+			(uuid "45fd52dc-5990-41df-9064-1ba27c1db610")
 		)
 		(instances
-			(project ""
+			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba"
-					(reference "E29")
+					(reference "A33")
 					(unit 1)
 				)
 			)
