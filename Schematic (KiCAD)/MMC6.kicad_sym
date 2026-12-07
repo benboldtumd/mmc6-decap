@@ -298,6 +298,207 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "AND_4"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 4.318 0)
+			(do_not_autoplace)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "AND_4"
+			(at 0 0 0)
+			(do_not_autoplace)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AND_4_0_1"
+			(polyline
+				(pts
+					(xy -2.54 2.54) (xy -2.54 4.445)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.54 -4.445)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AND_4_1_1"
+			(polyline
+				(pts
+					(xy 0.635 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy 0.635 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.635 2.54) (xy 3.175 2.54) (xy 3.175 -2.54) (xy 0.635 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin input line
+				(at -5.08 3.81 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 1.27 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -1.27 0)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -3.81 0)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "X"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "AND_5"
 		(pin_numbers
 			(hide yes)
@@ -7952,6 +8153,201 @@
 			)
 			(pin output line
 				(at 7.62 0 180)
+				(length 2.54)
+				(name "X"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "INVERT_DOUBLE"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 1.778 4.826 0)
+			(do_not_autoplace)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "INVERT_DOUBLE"
+			(at 0 -2.032 0)
+			(do_not_autoplace)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at -2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at -2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "INVERT_DOUBLE_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -2.54 2.54) (xy -1.27 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "INVERT_DOUBLE_1_1"
+			(circle
+				(center 1.905 2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.905 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Inverter"
+				(at 1.778 1.27 0)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 5.08 0 180)
 				(length 2.54)
 				(name "X"
 					(effects
@@ -17160,7 +17556,7 @@
 					(justify left)
 				)
 			)
-			(text "+OE"
+			(text "+OE1"
 				(at -8.382 -49.53 0)
 				(effects
 					(font
@@ -17169,7 +17565,7 @@
 					(justify left)
 				)
 			)
-			(text "A?"
+			(text "/OE2"
 				(at -8.382 -52.07 0)
 				(effects
 					(font
@@ -17271,7 +17667,7 @@
 			(pin input line
 				(at -11.43 -2.54 0)
 				(length 2.54)
-				(name "D0"
+				(name "A0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17289,7 +17685,7 @@
 			(pin input line
 				(at -11.43 -5.08 0)
 				(length 2.54)
-				(name "D1"
+				(name "A1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17307,7 +17703,7 @@
 			(pin input line
 				(at -11.43 -7.62 0)
 				(length 2.54)
-				(name "D2"
+				(name "A2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17325,7 +17721,7 @@
 			(pin input line
 				(at -11.43 -10.16 0)
 				(length 2.54)
-				(name "D3"
+				(name "A3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17343,7 +17739,7 @@
 			(pin input line
 				(at -11.43 -12.7 0)
 				(length 2.54)
-				(name "D4"
+				(name "A4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17361,7 +17757,7 @@
 			(pin input line
 				(at -11.43 -15.24 0)
 				(length 2.54)
-				(name "D5"
+				(name "A5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17379,7 +17775,7 @@
 			(pin input line
 				(at -11.43 -17.78 0)
 				(length 2.54)
-				(name "D6"
+				(name "A6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17397,7 +17793,7 @@
 			(pin input line
 				(at -11.43 -20.32 0)
 				(length 2.54)
-				(name "D7"
+				(name "A7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17415,7 +17811,7 @@
 			(pin input line
 				(at -11.43 -22.86 0)
 				(length 2.54)
-				(name "D7"
+				(name "A8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17577,7 +17973,7 @@
 			(pin input line
 				(at -11.43 -49.53 0)
 				(length 2.54)
-				(name "+OE"
+				(name "+OE1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17595,7 +17991,7 @@
 			(pin input line
 				(at -11.43 -52.07 0)
 				(length 2.54)
-				(name "A?"
+				(name "/OE2"
 					(effects
 						(font
 							(size 1.27 1.27)

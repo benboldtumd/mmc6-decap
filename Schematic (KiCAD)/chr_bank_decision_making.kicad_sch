@@ -12910,7 +12910,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "NAND_6_6"
+		(symbol "NAND_6_7"
 			(pin_numbers
 				(hide yes)
 			)
@@ -12967,7 +12967,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "NAND_6_6_0_1"
+			(symbol "NAND_6_7_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.54) (xy -2.54 6.985)
@@ -12993,7 +12993,7 @@
 					)
 				)
 			)
-			(symbol "NAND_6_6_1_1"
+			(symbol "NAND_6_7_1_1"
 				(polyline
 					(pts
 						(xy 0.635 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy 0.635 -2.54)
@@ -13158,7 +13158,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "NAND_6_7"
+		(symbol "NAND_6_8"
 			(pin_numbers
 				(hide yes)
 			)
@@ -13215,7 +13215,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "NAND_6_7_0_1"
+			(symbol "NAND_6_8_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.54) (xy -2.54 6.985)
@@ -13241,7 +13241,7 @@
 					)
 				)
 			)
-			(symbol "NAND_6_7_1_1"
+			(symbol "NAND_6_8_1_1"
 				(polyline
 					(pts
 						(xy 0.635 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy 0.635 -2.54)
@@ -20914,93 +20914,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NAND_6_7")
-		(lib_id "MMC6:NAND_6")
-		(at 359.41 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00719094-7840-49db-a92b-9c34c51c7df5")
-		(property "Reference" "E12"
-			(at 359.41 158.242 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 359.41 162.56 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 359.41 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 359.41 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 359.41 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "8a59619f-165b-4d8e-b43a-8b738e9084de")
-		)
-		(pin ""
-			(uuid "59cbefaa-2398-41bb-961e-740d32b87a06")
-		)
-		(pin ""
-			(uuid "60745fc4-06a9-493c-bb44-76953338e938")
-		)
-		(pin ""
-			(uuid "3c32cb54-4e56-4c68-b05a-45f233842834")
-		)
-		(pin ""
-			(uuid "823c11f3-6bd4-417c-b42e-66d1dd5085c8")
-		)
-		(pin ""
-			(uuid "a1377065-2ead-470c-ab95-3e829c9e90cc")
-		)
-		(pin ""
-			(uuid "abc35fcd-6bbd-42e3-aca5-d68a7aa0d7c9")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "E12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_4_2")
 		(lib_id "MMC6:NAND_4")
 		(at 256.54 83.82 0)
@@ -22197,6 +22110,91 @@
 		)
 	)
 	(symbol
+		(lib_name "NAND_6_1")
+		(lib_id "MMC6:NAND_6")
+		(at 104.14 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a0e8262-2d83-4dfc-8b9d-078285ba2114")
+		(property "Reference" "D28"
+			(at 104.14 64.262 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 104.14 68.58 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 104.14 69.85 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "8bfe04fa-1831-485e-9e07-0fc7c431cdf0")
+		)
+		(pin ""
+			(uuid "b96941c2-a699-4ca7-a75f-adf559672d2b")
+		)
+		(pin ""
+			(uuid "7f25536c-e67f-4d0b-aa9f-a87204479e96")
+		)
+		(pin ""
+			(uuid "31db657f-3477-4a72-aa40-fba09d9531e1")
+		)
+		(pin ""
+			(uuid "3e57148d-893f-4bed-99bf-18a1de68a069")
+		)
+		(pin ""
+			(uuid "38148975-3161-4bca-904e-6c3fe5df8642")
+		)
+		(pin ""
+			(uuid "9dd33fe5-45cd-49e0-b841-bb788698e894")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_3_1")
 		(lib_id "MMC6:NAND_3")
 		(at 171.45 50.8 0)
@@ -22269,6 +22267,91 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NAND_6_5")
+		(lib_id "MMC6:NAND_6")
+		(at 359.41 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30654027-5a36-4938-8b88-b1b88100180f")
+		(property "Reference" "D12"
+			(at 359.41 64.262 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 359.41 68.58 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 359.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 359.41 69.85 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "fcd372bb-053c-4d24-a33b-385b075c41ea")
+		)
+		(pin ""
+			(uuid "e683f375-7f2d-44da-82ff-12c33b73801e")
+		)
+		(pin ""
+			(uuid "5cf5274e-9d5d-4789-af12-044bb9466084")
+		)
+		(pin ""
+			(uuid "9dcbbb7b-1c45-4be5-90d9-b150e1123993")
+		)
+		(pin ""
+			(uuid "884b16fa-1f5c-4a9a-90df-50c4f0820a76")
+		)
+		(pin ""
+			(uuid "a1cdeae6-f14e-4d17-82b0-795497bc7b88")
+		)
+		(pin ""
+			(uuid "74e88649-3f7e-4037-86eb-d8a02f68dc65")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -22506,93 +22589,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_6_3")
-		(lib_id "MMC6:NAND_6")
-		(at 359.41 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5669b27c-9557-4fba-b6b4-aafa18f1b247")
-		(property "Reference" "D12"
-			(at 359.41 64.262 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 359.41 68.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 359.41 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 359.41 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 359.41 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "06d0f6e0-c9b6-4cba-9a7e-b25a61c937f5")
-		)
-		(pin ""
-			(uuid "09562ef5-0eb1-45ff-afa8-16702d550690")
-		)
-		(pin ""
-			(uuid "3327ee7d-bcc9-4d3b-9425-998c490810b2")
-		)
-		(pin ""
-			(uuid "bfffe618-1f7a-4c35-a085-bb677dee1507")
-		)
-		(pin ""
-			(uuid "5c7ab7cc-dc6c-41a4-aac1-00d8701bb1a3")
-		)
-		(pin ""
-			(uuid "e88504e2-becf-4a61-9035-8aa072508991")
-		)
-		(pin ""
-			(uuid "3ef7f78e-b497-49a0-9c22-acf68cf2fead")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -22838,6 +22834,91 @@
 		)
 	)
 	(symbol
+		(lib_name "NAND_6_3")
+		(lib_id "MMC6:NAND_6")
+		(at 189.23 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "630d80dd-295f-48ce-95ab-915446bddde0")
+		(property "Reference" "D23"
+			(at 189.23 64.262 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 189.23 68.58 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 189.23 69.85 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "babd6dd2-8646-43b9-ad5b-2db401e2e757")
+		)
+		(pin ""
+			(uuid "086cce24-45a9-4eb8-935c-4f6b53f85c23")
+		)
+		(pin ""
+			(uuid "7c4770d3-0e26-4200-a5e8-831f1960f231")
+		)
+		(pin ""
+			(uuid "89b7649f-9df9-4843-8f43-784c8d12bf1c")
+		)
+		(pin ""
+			(uuid "4f515973-fa36-48d4-905c-cedd0aedd9bf")
+		)
+		(pin ""
+			(uuid "906dd879-a958-483f-9a8b-22227be87719")
+		)
+		(pin ""
+			(uuid "579f2552-83b5-4ee3-a645-d17a94baa5c7")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MMC6:XNOR_2")
 		(at 35.56 120.65 0)
 		(unit 1)
@@ -22906,93 +22987,6 @@
 			(project ""
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "E2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_6_4")
-		(lib_id "MMC6:NAND_6")
-		(at 104.14 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ccc22fe-90ed-40d1-b6e0-621c3276340b")
-		(property "Reference" "D2"
-			(at 104.14 158.242 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 104.14 162.56 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "902dbe12-b395-4a09-98cc-86b26a03c45b")
-		)
-		(pin ""
-			(uuid "9d011b33-52bf-44c6-a562-aea21ddbfe38")
-		)
-		(pin ""
-			(uuid "9fd3c81f-9393-4e08-958f-720a13116d04")
-		)
-		(pin ""
-			(uuid "6ca65d7b-3070-4dd8-a3cc-187d4663b2ce")
-		)
-		(pin ""
-			(uuid "7394ede5-b94d-4b3c-8ae6-3d036a7dff23")
-		)
-		(pin ""
-			(uuid "72a22e37-8374-4ca9-ac30-1eb763dea032")
-		)
-		(pin ""
-			(uuid "1fba345e-aa22-425f-a37f-72b985fd790b")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -23544,93 +23538,6 @@
 		)
 	)
 	(symbol
-		(lib_name "NAND_6_2")
-		(lib_id "MMC6:NAND_6")
-		(at 104.14 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ec1734e-47c4-4a4f-b4d7-602f62046183")
-		(property "Reference" "D28"
-			(at 104.14 64.262 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 104.14 68.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "d61dd5f8-f7a9-4b20-9dda-08efc3c77a56")
-		)
-		(pin ""
-			(uuid "e3ee3c81-39a0-47e9-bcb1-954f3b214dea")
-		)
-		(pin ""
-			(uuid "6324ea52-91f1-49df-8f62-af6676894d37")
-		)
-		(pin ""
-			(uuid "23609007-e18d-482c-8be7-5ab0234b05ba")
-		)
-		(pin ""
-			(uuid "cee04292-a841-4b61-906e-3a3f9f019aab")
-		)
-		(pin ""
-			(uuid "c98a5753-ae71-44fd-a654-b69be47e33b5")
-		)
-		(pin ""
-			(uuid "ef1319d7-36c6-4532-9dcc-3796d1345e0c")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "D28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "NAND_3_11")
 		(lib_id "MMC6:NAND_3")
 		(at 171.45 135.89 0)
@@ -23780,6 +23687,91 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NAND_6_4")
+		(lib_id "MMC6:NAND_6")
+		(at 189.23 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "916b8f50-1d16-4d11-8a8a-64cf42c9f3a5")
+		(property "Reference" "D5"
+			(at 189.23 158.242 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 189.23 162.56 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 189.23 163.83 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "64b03db4-5ba0-4d2c-af16-2b1421ea25bc")
+		)
+		(pin ""
+			(uuid "f0cee3e3-e9ec-42ed-acfe-075a907d6021")
+		)
+		(pin ""
+			(uuid "750726b9-8813-45b8-80a5-bf31ee53494b")
+		)
+		(pin ""
+			(uuid "c291abe3-0828-443f-a59a-14fe7ccffd5e")
+		)
+		(pin ""
+			(uuid "766465c8-d57a-41d9-b074-37f815d948eb")
+		)
+		(pin ""
+			(uuid "171232d7-32be-4f77-881e-eaf5123a0e57")
+		)
+		(pin ""
+			(uuid "54a0d8d2-f806-4aef-bc90-fd780973de60")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -24029,7 +24021,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "999d6251-55e1-4423-bb21-024956459f14")
 		(property "Reference" "C13"
 			(at 274.32 64.262 0)
@@ -24068,13 +24059,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 274.32 68.58 0)
+		(property "Description" "[TP]"
+			(at 274.32 69.85 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
-				(hide yes)
 			)
 		)
 		(pin ""
@@ -24102,93 +24092,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_6_5")
-		(lib_id "MMC6:NAND_6")
-		(at 189.23 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99a53035-174c-40f9-8d74-8529a7054ad2")
-		(property "Reference" "D5"
-			(at 189.23 158.242 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 189.23 162.56 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 189.23 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "d8cc0e4c-5296-4522-9d6e-245b24013fd6")
-		)
-		(pin ""
-			(uuid "e7bc2382-3f2e-4127-ac08-d778d298f098")
-		)
-		(pin ""
-			(uuid "7fb1ab77-75b9-41c5-ae38-6e44fbafee08")
-		)
-		(pin ""
-			(uuid "0383fa3a-120d-4745-a778-2e637cfc69d2")
-		)
-		(pin ""
-			(uuid "9ddb19fb-244d-461d-a922-d12292714018")
-		)
-		(pin ""
-			(uuid "4058a4e1-f085-410d-bd39-8f2323130ded")
-		)
-		(pin ""
-			(uuid "38f18796-bbfa-413a-bfee-5eab69868596")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -24426,6 +24329,91 @@
 		)
 	)
 	(symbol
+		(lib_name "NAND_6_2")
+		(lib_id "MMC6:NAND_6")
+		(at 359.41 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a48d4d5a-7771-4bef-bdbb-90feef7e2ff7")
+		(property "Reference" "E12"
+			(at 359.41 158.242 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 359.41 162.56 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 359.41 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 359.41 163.83 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "188c445a-c42d-41d8-b388-55c5c1670d8a")
+		)
+		(pin ""
+			(uuid "08e08242-88ec-4647-aa63-4249cf809503")
+		)
+		(pin ""
+			(uuid "37af0892-9efd-44c6-9c50-998a1c2d5560")
+		)
+		(pin ""
+			(uuid "c2056b69-cf8b-4bad-afbf-fa74deabb1c7")
+		)
+		(pin ""
+			(uuid "852b92b6-9f8a-488c-be6f-3004b2810fe4")
+		)
+		(pin ""
+			(uuid "49341367-e713-47f7-836d-4b47faf7a8c2")
+		)
+		(pin ""
+			(uuid "16c36a9b-7542-496f-b347-49f74262de79")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "E12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_3_16")
 		(lib_id "MMC6:NAND_3")
 		(at 341.63 144.78 0)
@@ -24579,93 +24567,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "D24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_6_1")
-		(lib_id "MMC6:NAND_6")
-		(at 189.23 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a8e44474-65ff-480b-840c-f14b979839ff")
-		(property "Reference" "D23"
-			(at 189.23 64.262 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 189.23 68.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "477a69d6-fa1c-46ed-9048-3060e66440d0")
-		)
-		(pin ""
-			(uuid "6a39b389-2947-443f-95f3-1441ad61aaf6")
-		)
-		(pin ""
-			(uuid "9323d8fd-128a-4507-92cd-0e788145d485")
-		)
-		(pin ""
-			(uuid "2c6c3e92-e35e-4328-89a7-a133e3e5d756")
-		)
-		(pin ""
-			(uuid "c2252cf0-8f45-44e2-af50-fc32ebbc84c8")
-		)
-		(pin ""
-			(uuid "9eb2501e-9877-401b-9bee-ae0c0ecfbd80")
-		)
-		(pin ""
-			(uuid "9b8df2de-26a7-42ee-80d3-559f40ed36ad")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -24902,93 +24803,6 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "NAND_6_6")
-		(lib_id "MMC6:NAND_6")
-		(at 274.32 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3c8a3cb-206a-4e22-a36b-ebeef15c096c")
-		(property "Reference" "E16"
-			(at 274.32 158.242 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "NAND_6"
-			(at 274.32 162.56 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 274.32 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 274.32 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
-			(uuid "31d4283e-b1c5-47c9-8af5-40496564821c")
-		)
-		(pin ""
-			(uuid "fd7a9657-0d9e-4339-a16a-f886e2962757")
-		)
-		(pin ""
-			(uuid "909fdc1e-de4e-4d4d-987b-b1c9e5c75953")
-		)
-		(pin ""
-			(uuid "7b6721a9-da21-41ce-92f8-24fd47d56e6c")
-		)
-		(pin ""
-			(uuid "a41b4dce-58b3-406b-a7a6-6eec808a4bc7")
-		)
-		(pin ""
-			(uuid "f2dbf298-67fa-4588-a2d5-524f9c384df6")
-		)
-		(pin ""
-			(uuid "943c4300-8f13-4a34-af3f-d621ddb23af2")
-		)
-		(instances
-			(project "MMC6"
-				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
-					(reference "E16")
 					(unit 1)
 				)
 			)
@@ -25235,6 +25049,91 @@
 		)
 	)
 	(symbol
+		(lib_name "NAND_6_8")
+		(lib_id "MMC6:NAND_6")
+		(at 104.14 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7c8196b-1c4d-4ddc-b4b6-0e0f3147aa97")
+		(property "Reference" "D2"
+			(at 104.14 158.242 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 104.14 162.56 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 104.14 163.83 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "9fd7c3d9-893d-46b0-a85d-1494eabf2f3d")
+		)
+		(pin ""
+			(uuid "5dff0203-27d0-4602-b433-5f8dba8780ee")
+		)
+		(pin ""
+			(uuid "b9899bc6-a963-4f55-af5c-2c4a9cebafa0")
+		)
+		(pin ""
+			(uuid "53d3b8b3-2641-4151-ab4c-c576f64bfc82")
+		)
+		(pin ""
+			(uuid "83959d7d-2d09-4607-994b-f3e420647250")
+		)
+		(pin ""
+			(uuid "f9a4f364-b970-41b6-a8e0-d4f02ea272a4")
+		)
+		(pin ""
+			(uuid "744b8817-786f-4c98-9a51-18b9a9c3fe5b")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "NAND_4_18")
 		(lib_id "MMC6:NAND_4")
 		(at 86.36 166.37 0)
@@ -25310,6 +25209,91 @@
 			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "B5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "NAND_6_7")
+		(lib_id "MMC6:NAND_6")
+		(at 274.32 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7d6d9df-5ae7-44ef-8f8f-630c6aecc81a")
+		(property "Reference" "E16"
+			(at 274.32 158.242 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "NAND_6"
+			(at 274.32 162.56 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "[TP]"
+			(at 274.32 163.83 0)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(pin ""
+			(uuid "625a3402-f4f3-4ca2-8f7a-43527b7261b1")
+		)
+		(pin ""
+			(uuid "c8e0ff49-c978-40cd-b887-d2f3d3a12e65")
+		)
+		(pin ""
+			(uuid "18222573-c73d-4e04-a395-5ce0b05c2680")
+		)
+		(pin ""
+			(uuid "105ef86c-80e6-44a3-bf41-8277bda1eb4b")
+		)
+		(pin ""
+			(uuid "2cc27e3b-c7f6-4f5b-a563-a0c97a2b6419")
+		)
+		(pin ""
+			(uuid "66abc830-a988-4f42-8f11-d6c0f801c029")
+		)
+		(pin ""
+			(uuid "da2ba61f-d289-4c18-bc7b-ba1f6b6f141c")
+		)
+		(instances
+			(project "MMC6"
+				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
+					(reference "E16")
 					(unit 1)
 				)
 			)
