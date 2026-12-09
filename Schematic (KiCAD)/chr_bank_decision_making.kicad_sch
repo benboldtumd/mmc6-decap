@@ -22984,7 +22984,7 @@
 			(uuid "3d8be4c8-5d8f-427c-9518-c45d15f9df58")
 		)
 		(instances
-			(project ""
+			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "E2")
 					(unit 1)
@@ -24239,7 +24239,7 @@
 			(uuid "b82dc559-04ca-46ef-9d32-c88786f2adeb")
 		)
 		(instances
-			(project ""
+			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/b4f93c22-25b5-4a29-8771-5b363073191a"
 					(reference "B4")
 					(unit 1)

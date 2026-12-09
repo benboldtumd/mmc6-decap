@@ -53976,7 +53976,7 @@
 			(uuid "a811f90b-743e-4fa0-982e-cc70a897180c")
 		)
 		(instances
-			(project ""
+			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/9c3799ab-6551-4223-873d-a381e6a7d233"
 					(reference "J32")
 					(unit 1)
@@ -57567,7 +57567,7 @@
 			(uuid "0218c7dd-dbd4-44c4-905e-25687a345897")
 		)
 		(instances
-			(project ""
+			(project "MMC6"
 				(path "/05f511e0-3ca4-43ee-a60b-1fa666488fba/9c3799ab-6551-4223-873d-a381e6a7d233"
 					(reference "H23")
 					(unit 1)
